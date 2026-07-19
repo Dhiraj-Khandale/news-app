@@ -12,7 +12,8 @@ const App = () => {
   const [progress, setProgress] = useState(0);
 
   return (
-    <Router>
+    // <Router>
+    <Router basename="/news-app">
       <NavBar />
 
       <LoadingBar
