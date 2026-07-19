@@ -1,3 +1,45 @@
+# React News App
+
+A modern news application built with React.js that displays the latest news across multiple categories using a News API.
+
+## Features
+
+- Latest news from multiple categories
+- Responsive user interface
+- Infinite scrolling
+- Loading spinner
+- Fast and clean design
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- News API
+
+## Installation
+
+```bash
+git clone https://github.com/Dhiraj-Khandale/news-app.git
+cd news-app
+npm install
+npm start
+```
+
+## Live Demo
+
+https://dhiraj-khandale.github.io/news-app
+
+## Note
+
+The live version may not display news because the free News API has deployment restrictions.
+
+## Author
+
+**Dhiraj Khandale**
+- GitHub: https://github.com/Dhiraj-Khandale
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
